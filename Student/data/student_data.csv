@@ -1,0 +1,14 @@
+
+
+
+study_hours,attendance,assignments,previous_score,extracurricular,result
+2,60,5,50,0,fail
+5,75,7,65,1,pass
+8,90,9,80,1,pass
+1,50,3,40,0,fail
+6,85,8,70,1,pass
+3,65,6,55,0,fail
+7,88,9,78,1,pass
+2,55,4,45,0,fail
+9,92,10,85,1,pass
+4,70,6,60,0,pass
