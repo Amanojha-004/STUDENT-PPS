@@ -10,7 +10,7 @@ from src.predict import predict_student
 from src.evaluate import detect_weakness, get_study_advice
 from src.config import DATA_PATH
 
-# ---------------- LOGIN SYSTEM ----------------
+# -------------- LOGIN SYSTEM ----------------
 # def login():
 
 #     st.title("🔐 Student Login")
